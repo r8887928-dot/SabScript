@@ -1,0 +1,6 @@
+frames/
+check/
+snd/*.mp3
+snd/mix.wav
+__pycache__/
+render.log
