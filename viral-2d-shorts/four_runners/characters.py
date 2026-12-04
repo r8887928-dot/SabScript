@@ -16,7 +16,7 @@ ANKLE_H = 0.05       # лодыжка над землёй, когда стопа
 PALETTES = {
     'MOTIVATION': dict(shirt='#3BA7FF', shirt2='#2a7fd0', shorts='#1E4F99', shorts2='#173d77', shoe='#FFFFFF', shoe2='#d6dbe4', skin='#F2C29B', skin2='#d9a77f', hair='#3b2a20', accent='#FFE14A'),
     'EGO': dict(shirt='#8E4DFF', shirt2='#6d36cc', shorts='#3B1E73', shorts2='#2c1656', shoe='#FFD23A', shoe2='#d9ad1d', skin='#E8B48C', skin2='#cc9670', hair='#1d1420', accent='#FFD23A'),
-    'DISCIPLINE': dict(shirt='#FFC21A', shirt2='#d99e05', shorts='#2B2B33', shorts2='#1d1d23', shoe='#FF8A00', shoe2='#d06d00', skin='#C98E66', skin2='#ad7552', hair='#141014', accent='#2B2B33'),
+    'DISCIPLINE': dict(shirt='#FFC21A', shirt2='#d99e05', shorts='#3d4a6b', shorts2='#2f3954', shoe='#FF8A00', shoe2='#d06d00', skin='#C98E66', skin2='#ad7552', hair='#141014', accent='#2B2B33'),
     'OBSESSION': dict(shirt='#FF3B3B', shirt2='#cc2424', shorts='#5A0E14', shorts2='#43090e', shoe='#18181b', shoe2='#0d0d0f', skin='#F0BE98', skin2='#d4a27c', hair='#26150f', accent='#B3121B'),
 }
 
@@ -24,8 +24,8 @@ PALETTES = {
 def part(name, ptsfn, col, z, parent, loc=(0, 0), ink=True):
     """заливка + контур; ptsfn(grow) -> точки"""
     fill = poly(name, ptsfn(0), emis('c_' + col, col), z, parent, loc)
-    if ink:
-        poly(name + '_ink', ptsfn(OUT), emis('c_' + INK, INK), z - 0.004, parent, loc)
+    if ink:   # контур — дочерний объект самой детали: поворачивается вместе с ней
+        poly(name + '_ink', ptsfn(OUT), emis('c_' + INK, INK), -0.004, fill, (0, 0))
     return fill
 
 
@@ -37,7 +37,7 @@ def build(cname, anchor, zbase):
     for side, zoff, dark in (('B', 0.00, True), ('A', 0.12, False)):
         sh, sk, so = (p['shorts2'], p['skin2'], p['shoe2']) if dark else (p['shorts'], p['skin'], p['shoe'])
         th = part(f'{cname}_thigh{side}', lambda g: capsule(L_THIGH + g, W_THIGH + 2 * g), sk, zoff + 0.01, pelvis)
-        poly(f'{cname}_shortleg{side}', capsule(0.24, W_THIGH + 0.05), emis('c_' + sh, sh), 0.003, th)
+        part(f'{cname}_shortleg{side}', lambda g: capsule(0.07 + g, W_THIGH + 0.035 + 2 * g), sh, 0.004, th)
         shn = part(f'{cname}_shin{side}', lambda g: capsule(L_SHIN + g, W_SHIN + 2 * g), sk, zoff + 0.006, th, (0, -L_THIGH))
         ft = part(f'{cname}_foot{side}', lambda g: rrect(0.27 + 2 * g, 0.1 + 2 * g, 0.045 + g, 0.07, -0.01), so, zoff + 0.012, shn, (0, -L_SHIN))
         sole = poly(f'{cname}_sole{side}', rrect(0.27, 0.035, 0.015, 0.07, -0.045), emis('c_#f2f2f2' if not dark else 'c_#bfc3c9', '#f2f2f2' if not dark else '#bfc3c9'), 0.0005, ft)

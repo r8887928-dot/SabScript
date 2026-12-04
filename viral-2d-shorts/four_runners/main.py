@@ -63,14 +63,11 @@ for i, (cname, yc) in enumerate(LANES):
     L = ENV.build_lane(i, cname, yc, crowd=(cname == 'EGO'), seed=11 + i * 7)
     anchor = empty(f'anchor{i}', L['root'], (RUN_X, ENV.GROUND, 0.2))
     R = C.build(cname, anchor, 0.0)
-    sh = C.shadow(f'shadow{i}', L['root'], 0.15); sh.location = (RUN_X + 0.02, ENV.GROUND + 0.01, 0.15)
     frames, ground, contacts = RA.simulate(CFG[cname])
     RA.apply(R, frames, bake)
-    bake(sh, 'scale', 0, [max(0.55, 1 - (p['hip'] - 0.86) * 2.2) if p['pelvis_rot'] > -0.5 else 1.5 for p in frames])
     ENV.scroll(L, ground)
     TY.lane_label(i, cname, C.PALETTES[cname]['shirt'], L['root'])
     lanes[cname], sims[cname], riders[cname] = L, (frames, ground, contacts), R
-emis('c_shadow', '#000000', alpha=True).node_tree.nodes['Mix Shader'].inputs[0].default_value = 0.28
 
 # дистанция: по пути DISCIPLINE, 42,2 км на финише
 g_dis = sims['DISCIPLINE'][1]; f_fin = int(T_FIN * FPS); g_fin = g_dis[f_fin]
