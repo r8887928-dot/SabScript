@@ -1,0 +1,354 @@
+[
+ {
+  "key": "breath",
+  "file": "snd/breath_0.mp3",
+  "title": "Huff 1",
+  "creator": "_stubb",
+  "license": "cc0",
+  "url": "https://freesound.org/people/_stubb/sounds/389652"
+ },
+ {
+  "key": "breath",
+  "file": "snd/breath_1.mp3",
+  "title": "Heavy Breath - 1.wav",
+  "creator": "SpaceJoe",
+  "license": "cc0",
+  "url": "https://freesound.org/people/SpaceJoe/sounds/485684"
+ },
+ {
+  "key": "breath",
+  "file": "snd/breath_2.mp3",
+  "title": "MechBreath.wav",
+  "creator": "eardeer",
+  "license": "by",
+  "url": "https://freesound.org/people/eardeer/sounds/385083"
+ },
+ {
+  "key": "clap",
+  "file": "snd/clap_0.mp3",
+  "title": "Solo Clap",
+  "creator": "OwlStorm",
+  "license": "cc0",
+  "url": "https://freesound.org/people/OwlStorm/sounds/151219"
+ },
+ {
+  "key": "clap",
+  "file": "snd/clap_1.mp3",
+  "title": "Clap, Single, 11.wav",
+  "creator": "InspectorJ",
+  "license": "by",
+  "url": "https://freesound.org/people/InspectorJ/sounds/404540"
+ },
+ {
+  "key": "clap",
+  "file": "snd/clap_2.mp3",
+  "title": "Clap, Single, 15.wav",
+  "creator": "InspectorJ",
+  "license": "by",
+  "url": "https://freesound.org/people/InspectorJ/sounds/404544"
+ },
+ {
+  "key": "land",
+  "file": "snd/land_0.mp3",
+  "title": "Jumping Over Object While Hiking",
+  "creator": "Yoyodaman234",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Yoyodaman234/sounds/349081"
+ },
+ {
+  "key": "land",
+  "file": "snd/land_1.mp3",
+  "title": "player_jump.wav",
+  "creator": "laurenmg95",
+  "license": "by",
+  "url": "https://freesound.org/people/laurenmg95/sounds/386691"
+ },
+ {
+  "key": "land",
+  "file": "snd/land_2.mp3",
+  "title": "Jump Into Gravel.MP3",
+  "creator": "EchoCinematics",
+  "license": "cc0",
+  "url": "https://freesound.org/people/EchoCinematics/sounds/132901"
+ },
+ {
+  "key": "shutter",
+  "file": "snd/shutter_0.mp3",
+  "title": "Camera Shutter",
+  "creator": "roachpowder",
+  "license": "cc0",
+  "url": "https://freesound.org/people/roachpowder/sounds/170229"
+ },
+ {
+  "key": "shutter",
+  "file": "snd/shutter_1.mp3",
+  "title": "Camera Shutter, Fast, A.wav",
+  "creator": "InspectorJ",
+  "license": "by",
+  "url": "https://freesound.org/people/InspectorJ/sounds/360329"
+ },
+ {
+  "key": "shutter",
+  "file": "snd/shutter_2.mp3",
+  "title": "Camera Shutter",
+  "creator": "ThompsonMan",
+  "license": "by",
+  "url": "https://freesound.org/people/ThompsonMan/sounds/166500"
+ },
+ {
+  "key": "notif",
+  "file": "snd/notif_0.mp3",
+  "title": "Phone Notification",
+  "creator": "PearceWilsonKing",
+  "license": "cc0",
+  "url": "https://freesound.org/people/PearceWilsonKing/sounds/413691"
+ },
+ {
+  "key": "notif",
+  "file": "snd/notif_1.mp3",
+  "title": "Chime Notification",
+  "creator": "Jofae",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Jofae/sounds/380482"
+ },
+ {
+  "key": "notif",
+  "file": "snd/notif_2.mp3",
+  "title": "phone short buzz",
+  "creator": "richwise",
+  "license": "cc0",
+  "url": "https://freesound.org/people/richwise/sounds/476836"
+ },
+ {
+  "key": "power_off",
+  "file": "snd/power_off_0.mp3",
+  "title": "Power Down.wav",
+  "creator": "DrMrSir",
+  "license": "by",
+  "url": "https://freesound.org/people/DrMrSir/sounds/529558"
+ },
+ {
+  "key": "power_off",
+  "file": "snd/power_off_1.mp3",
+  "title": "power-down-01.wav",
+  "creator": "newagesoup",
+  "license": "cc0",
+  "url": "https://freesound.org/people/newagesoup/sounds/348249"
+ },
+ {
+  "key": "power_off",
+  "file": "snd/power_off_2.mp3",
+  "title": "power-down-02.wav",
+  "creator": "newagesoup",
+  "license": "cc0",
+  "url": "https://freesound.org/people/newagesoup/sounds/348251"
+ },
+ {
+  "key": "birds",
+  "file": "snd/birds_0.mp3",
+  "title": "Bird call in spring.mp3",
+  "creator": "jmiddlesworth",
+  "license": "cc0",
+  "url": "https://freesound.org/people/jmiddlesworth/sounds/364663"
+ },
+ {
+  "key": "birds",
+  "file": "snd/birds_1.mp3",
+  "title": "Morning on my street",
+  "creator": "VlatkoBlazek",
+  "license": "by",
+  "url": "https://freesound.org/people/VlatkoBlazek/sounds/261307"
+ },
+ {
+  "key": "birds",
+  "file": "snd/birds_2.mp3",
+  "title": "bird chirps3.wav",
+  "creator": "keweldog",
+  "license": "cc0",
+  "url": "https://freesound.org/people/keweldog/sounds/182796"
+ },
+ {
+  "key": "leaves",
+  "file": "snd/leaves_0.mp3",
+  "title": "Wind Through Trees 3b",
+  "creator": "spoonbender",
+  "license": "by",
+  "url": "https://freesound.org/people/spoonbender/sounds/244942"
+ },
+ {
+  "key": "leaves",
+  "file": "snd/leaves_1.mp3",
+  "title": "Aspen tree in strong wind.wav",
+  "creator": "juskiddink",
+  "license": "by",
+  "url": "https://freesound.org/people/juskiddink/sounds/78955"
+ },
+ {
+  "key": "leaves",
+  "file": "snd/leaves_2.mp3",
+  "title": "Tree Rustle 3.aif",
+  "creator": "le_abbaye_Noirlac",
+  "license": "by",
+  "url": "https://freesound.org/people/le_abbaye_Noirlac/sounds/129427"
+ },
+ {
+  "key": "snow",
+  "file": "snd/snow_0.mp3",
+  "title": "DMP013016 HEAVYSNOWSTORM.wav",
+  "creator": "martypinso",
+  "license": "cc0",
+  "url": "https://freesound.org/people/martypinso/sounds/22606"
+ },
+ {
+  "key": "snow",
+  "file": "snd/snow_1.mp3",
+  "title": "swirling winter wind gusty grains sand.flac",
+  "creator": "kyles",
+  "license": "cc0",
+  "url": "https://freesound.org/people/kyles/sounds/454213"
+ },
+ {
+  "key": "snow",
+  "file": "snd/snow_2.mp3",
+  "title": "Winter, Windy (Looped)",
+  "creator": "TheDweebMan",
+  "license": "by",
+  "url": "https://freesound.org/people/TheDweebMan/sounds/333900"
+ },
+ {
+  "key": "tick",
+  "file": "snd/tick_0.mp3",
+  "title": "clock ticking fast",
+  "creator": "davidqr",
+  "license": "cc0",
+  "url": "https://freesound.org/people/davidqr/sounds/416619"
+ },
+ {
+  "key": "tick",
+  "file": "snd/tick_1.mp3",
+  "title": "Fast Ticking",
+  "creator": "PatrickLieberkind",
+  "license": "by",
+  "url": "https://freesound.org/people/PatrickLieberkind/sounds/212972"
+ },
+ {
+  "key": "tick",
+  "file": "snd/tick_2.mp3",
+  "title": "20060810.peters.clock.02.flac",
+  "creator": "dobroide",
+  "license": "by",
+  "url": "https://freesound.org/people/dobroide/sounds/21935"
+ },
+ {
+  "key": "sparkle",
+  "file": "snd/sparkle_0.mp3",
+  "title": "Menu FX 01",
+  "creator": "Nightflame",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Nightflame/sounds/397604"
+ },
+ {
+  "key": "sparkle",
+  "file": "snd/sparkle_1.mp3",
+  "title": "Sparkling Star 01.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/462095"
+ },
+ {
+  "key": "sparkle",
+  "file": "snd/sparkle_2.mp3",
+  "title": "Sparkling Star 04.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/462092"
+ },
+ {
+  "key": "body_fall",
+  "file": "snd/body_fall_0.mp3",
+  "title": "body-fall-5.wav",
+  "creator": "CosmicEmbers",
+  "license": "by",
+  "url": "https://freesound.org/people/CosmicEmbers/sounds/160742"
+ },
+ {
+  "key": "body_fall",
+  "file": "snd/body_fall_1.mp3",
+  "title": "Body fall_04.wav",
+  "creator": "deleted_user_2104797",
+  "license": "cc0",
+  "url": "https://freesound.org/people/deleted_user_2104797/sounds/346692"
+ },
+ {
+  "key": "body_fall",
+  "file": "snd/body_fall_2.mp3",
+  "title": "Body fall_01.wav",
+  "creator": "deleted_user_2104797",
+  "license": "cc0",
+  "url": "https://freesound.org/people/deleted_user_2104797/sounds/346695"
+ },
+ {
+  "key": "grunt",
+  "file": "snd/grunt_0.mp3",
+  "title": "Angry Grunt",
+  "creator": "Rocotilos",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Rocotilos/sounds/341489"
+ },
+ {
+  "key": "grunt",
+  "file": "snd/grunt_1.mp3",
+  "title": "Injured Grunts",
+  "creator": "trettfilms",
+  "license": "cc0",
+  "url": "https://freesound.org/people/trettfilms/sounds/128227"
+ },
+ {
+  "key": "grunt",
+  "file": "snd/grunt_2.mp3",
+  "title": "Grunts",
+  "creator": "ckvoiceover",
+  "license": "by",
+  "url": "https://freesound.org/people/ckvoiceover/sounds/401340"
+ },
+ {
+  "key": "grunt",
+  "file": "snd/grunt_3.mp3",
+  "title": "GRUNT 2.wav",
+  "creator": "vmgraw",
+  "license": "cc0",
+  "url": "https://freesound.org/people/vmgraw/sounds/257709"
+ },
+ {
+  "key": "bar",
+  "file": "snd/bar_0.mp3",
+  "title": "Metal pipe hit by metal",
+  "creator": "copyc4t",
+  "license": "by",
+  "url": "https://freesound.org/people/copyc4t/sounds/244611"
+ },
+ {
+  "key": "bar",
+  "file": "snd/bar_1.mp3",
+  "title": "Metallic Pipe Hits on Concrete in Basement.aif",
+  "creator": "RutgerMuller",
+  "license": "cc0",
+  "url": "https://freesound.org/people/RutgerMuller/sounds/104373"
+ },
+ {
+  "key": "bar",
+  "file": "snd/bar_2.mp3",
+  "title": "Hollow Metal Pipe Hits",
+  "creator": "Zott820",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Zott820/sounds/271170"
+ },
+ {
+  "key": "bar",
+  "file": "snd/bar_3.mp3",
+  "title": "Metal pipe hit by knuckles",
+  "creator": "copyc4t",
+  "license": "by",
+  "url": "https://freesound.org/people/copyc4t/sounds/244614"
+ }
+]
