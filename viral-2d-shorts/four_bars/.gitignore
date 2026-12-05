@@ -8,3 +8,4 @@ snd/fetch.log
 __pycache__/
 render.log
 *.blend1
+*.log
