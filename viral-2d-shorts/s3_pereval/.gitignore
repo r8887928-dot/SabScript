@@ -1,0 +1,11 @@
+frames/
+test/
+test2/
+check/
+snd/*.mp3
+snd/mix.wav
+snd/fetch.log
+__pycache__/
+render.log
+*.blend1
+*.log

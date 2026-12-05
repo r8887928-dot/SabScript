@@ -1,0 +1,274 @@
+[
+ {
+  "key": "grab",
+  "file": "snd/grab_0.mp3",
+  "title": "patting rock.wav",
+  "creator": "Edelhanie",
+  "license": "by",
+  "url": "https://freesound.org/people/Edelhanie/sounds/594659"
+ },
+ {
+  "key": "carabiner",
+  "file": "snd/carabiner_0.mp3",
+  "title": "Carabiner Attach to Harness",
+  "creator": "Kinoton",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Kinoton/sounds/399926"
+ },
+ {
+  "key": "carabiner",
+  "file": "snd/carabiner_1.mp3",
+  "title": "close carabiner",
+  "creator": "Eelke",
+  "license": "by",
+  "url": "https://freesound.org/people/Eelke/sounds/387196"
+ },
+ {
+  "key": "carabiner",
+  "file": "snd/carabiner_2.mp3",
+  "title": "Climbing Rope With Caribiner.wav",
+  "creator": "Benboncan",
+  "license": "by",
+  "url": "https://freesound.org/people/Benboncan/sounds/68161"
+ },
+ {
+  "key": "carabiner",
+  "file": "snd/carabiner_3.mp3",
+  "title": "Hook_Sound",
+  "creator": "PinnaclePickle",
+  "license": "cc0",
+  "url": "https://freesound.org/people/PinnaclePickle/sounds/565732"
+ },
+ {
+  "key": "rope",
+  "file": "snd/rope_0.mp3",
+  "title": "Climbing Rope Through Hand.wav",
+  "creator": "Benboncan",
+  "license": "by",
+  "url": "https://freesound.org/people/Benboncan/sounds/68158"
+ },
+ {
+  "key": "rope",
+  "file": "snd/rope_1.mp3",
+  "title": "Climbing Rope With Caribiner.wav",
+  "creator": "Benboncan",
+  "license": "by",
+  "url": "https://freesound.org/people/Benboncan/sounds/68161"
+ },
+ {
+  "key": "rope",
+  "file": "snd/rope_2.mp3",
+  "title": "Ropeswoosh 4.wav",
+  "creator": "Benboncan",
+  "license": "by",
+  "url": "https://freesound.org/people/Benboncan/sounds/78248"
+ },
+ {
+  "key": "rope",
+  "file": "snd/rope_3.mp3",
+  "title": "Climb_Rope_Loop_00.wav",
+  "creator": "LittleRobotSoundFactory",
+  "license": "by",
+  "url": "https://freesound.org/people/LittleRobotSoundFactory/sounds/270305"
+ },
+ {
+  "key": "ropecatch",
+  "file": "snd/ropecatch_0.mp3",
+  "title": "whip.wav",
+  "creator": "_def",
+  "license": "by",
+  "url": "https://freesound.org/people/_def/sounds/346524"
+ },
+ {
+  "key": "ropecatch",
+  "file": "snd/ropecatch_1.mp3",
+  "title": "rope-loop.wav",
+  "creator": "lancelottjones",
+  "license": "by",
+  "url": "https://freesound.org/people/lancelottjones/sounds/9324"
+ },
+ {
+  "key": "ropecatch",
+  "file": "snd/ropecatch_2.mp3",
+  "title": "Rope spin H2",
+  "creator": "Department64",
+  "license": "by",
+  "url": "https://freesound.org/people/Department64/sounds/668968"
+ },
+ {
+  "key": "ropecatch",
+  "file": "snd/ropecatch_3.mp3",
+  "title": "Whip.mp3",
+  "creator": "Donnyatta",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Donnyatta/sounds/508381"
+ },
+ {
+  "key": "scream",
+  "file": "snd/scream_0.mp3",
+  "title": "Falling From Sky-High",
+  "creator": "unfa",
+  "license": "cc0",
+  "url": "https://freesound.org/people/unfa/sounds/188085"
+ },
+ {
+  "key": "scream",
+  "file": "snd/scream_1.mp3",
+  "title": "human male scream 1",
+  "creator": "JohnsonBrandEditing",
+  "license": "cc0",
+  "url": "https://freesound.org/people/JohnsonBrandEditing/sounds/243377"
+ },
+ {
+  "key": "scream",
+  "file": "snd/scream_2.mp3",
+  "title": "human male scream 2",
+  "creator": "JohnsonBrandEditing",
+  "license": "cc0",
+  "url": "https://freesound.org/people/JohnsonBrandEditing/sounds/243376"
+ },
+ {
+  "key": "scream",
+  "file": "snd/scream_3.mp3",
+  "title": "male pain sound effects.wav",
+  "creator": "rockittt",
+  "license": "cc0",
+  "url": "https://freesound.org/people/rockittt/sounds/442288"
+ },
+ {
+  "key": "error",
+  "file": "snd/error_0.mp3",
+  "title": "SITs 2.wav",
+  "creator": "kwahmah_02",
+  "license": "by",
+  "url": "https://freesound.org/people/kwahmah_02/sounds/245313"
+ },
+ {
+  "key": "error",
+  "file": "snd/error_2.mp3",
+  "title": "SITs 1.wav",
+  "creator": "kwahmah_02",
+  "license": "by",
+  "url": "https://freesound.org/people/kwahmah_02/sounds/245311"
+ },
+ {
+  "key": "eagle",
+  "file": "snd/eagle_0.mp3",
+  "title": "Bald Eagle.wav",
+  "creator": "CCCanary",
+  "license": "cc0",
+  "url": "https://freesound.org/people/CCCanary/sounds/350753"
+ },
+ {
+  "key": "eagle",
+  "file": "snd/eagle_1.mp3",
+  "title": "lost_maples_baby_eagle.flac",
+  "creator": "wjoojoo",
+  "license": "by",
+  "url": "https://freesound.org/people/wjoojoo/sounds/193880"
+ },
+ {
+  "key": "heartbeat",
+  "file": "snd/heartbeat_0.mp3",
+  "title": "Heartbeat.",
+  "creator": "urupin",
+  "license": "by",
+  "url": "https://freesound.org/people/urupin/sounds/92036"
+ },
+ {
+  "key": "heartbeat",
+  "file": "snd/heartbeat_1.mp3",
+  "title": "Heartbeat 5sec Int.wav",
+  "creator": "Benboncan",
+  "license": "by",
+  "url": "https://freesound.org/people/Benboncan/sounds/108207"
+ },
+ {
+  "key": "heartbeat",
+  "file": "snd/heartbeat_2.mp3",
+  "title": "Four Heartbeats HQ_BeatSmith.wav",
+  "creator": "Lunardrive",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Lunardrive/sounds/22416"
+ },
+ {
+  "key": "heartbeat",
+  "file": "snd/heartbeat_3.mp3",
+  "title": "Single Heartbeat Clean HQ_BeatSmith.wav",
+  "creator": "Lunardrive",
+  "license": "cc0",
+  "url": "https://freesound.org/people/Lunardrive/sounds/22440"
+ },
+ {
+  "key": "dizzy",
+  "file": "snd/dizzy_0.mp3",
+  "title": "Cartoon, Dizzy 04.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/455268"
+ },
+ {
+  "key": "dizzy",
+  "file": "snd/dizzy_1.mp3",
+  "title": "Cartoon, Dizzy 03.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/455263"
+ },
+ {
+  "key": "dizzy",
+  "file": "snd/dizzy_2.mp3",
+  "title": "Cartoon, Dizzy 01.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/455265"
+ },
+ {
+  "key": "dizzy",
+  "file": "snd/dizzy_3.mp3",
+  "title": "Cartoon, Dizzy 05.wav",
+  "creator": "MATRIXXX_",
+  "license": "cc0",
+  "url": "https://freesound.org/people/MATRIXXX_/sounds/455267"
+ },
+ {
+  "key": "rockfall",
+  "file": "snd/rockfall_0.mp3",
+  "title": "avl05.wav",
+  "creator": "blaukreuz",
+  "license": "cc0",
+  "url": "https://freesound.org/people/blaukreuz/sounds/162674"
+ },
+ {
+  "key": "rockfall",
+  "file": "snd/rockfall_1.mp3",
+  "title": "avl04.wav",
+  "creator": "blaukreuz",
+  "license": "cc0",
+  "url": "https://freesound.org/people/blaukreuz/sounds/162668"
+ },
+ {
+  "key": "rockfall",
+  "file": "snd/rockfall_2.mp3",
+  "title": "avl03.wav",
+  "creator": "blaukreuz",
+  "license": "cc0",
+  "url": "https://freesound.org/people/blaukreuz/sounds/162669"
+ },
+ {
+  "key": "rockfall",
+  "file": "snd/rockfall_3.mp3",
+  "title": "avl02.wav",
+  "creator": "blaukreuz",
+  "license": "cc0",
+  "url": "https://freesound.org/people/blaukreuz/sounds/162670"
+ },
+ {
+  "key": "grab",
+  "file": "snd/grab_3.mp3",
+  "title": "walking up stairs 150903_0759 ST.wav",
+  "creator": "klankbeeld",
+  "license": "by",
+  "url": "https://freesound.org/people/klankbeeld/sounds/321385"
+ }
+]

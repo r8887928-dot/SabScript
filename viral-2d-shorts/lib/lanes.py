@@ -73,8 +73,8 @@ def expand(idx, r, cx, t0, t1, ret=None, S=2.3, yc=-1.4, yto=0.0, z=3.0, z0=0.0)
         bake(sep, 'scale', 1, v)
 
 
-def counter(label_text, value_text, out=None, beat=None):
-    lab = TY.text('dist_label', label_text, 0.6, '#9aa3b5', None, (0, 6.82), 2.5, outline=0)
+def counter(label_text, value_text, out=None, beat=None, lab_col='#9aa3b5', lab_outline=0):
+    lab = TY.text('dist_label', label_text, 0.6, lab_col, None, (0, 6.82), 2.5, outline=lab_outline)
     val = TY.text('counter', value_text, 1.0, '#ffffff', None, (0, 6.08), 2.5)
     def fn(t):
         s = 1.0
